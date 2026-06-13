@@ -70,3 +70,7 @@
 
 This empathy process helps developers understand students' real challenges and create an AI Study Assistant App that delivers a personalized, engaging, and effective learning experience.
 
+
+
+LUCID CHART SHAREABLE LINK
+https://lucid.app/lucidchart/6a21d65b-d856-469c-8c4e-97c364360075/edit?viewport_loc=-1190%2C-1818%2C4210%2C1907%2C0_0&invitationId=inv_9e799e7c-86a7-477d-9d10-bd00ebd2496b
